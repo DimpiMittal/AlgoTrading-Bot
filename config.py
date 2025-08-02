@@ -1,0 +1,4 @@
+STOCKS = ["RELIANCE.NS", "INFY.NS", "TCS.NS"]
+SHEET_NAME = "AlgoTradeLog"
+TRADING_DAYS = 180 
+
